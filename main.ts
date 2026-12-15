@@ -1,4 +1,4 @@
-// Pump.fun 6H Paper Sprint (Dec 15) — selective trend rider.
+// Pump.fun 6H Paper Sprint (Dec 15) — selective dip-buy trend rider.
 //
 // The wire is agent-fun/replay/v2: a hello line fixes the caps (10 SOL paper
 // capital, at most 5 open positions, one batch of orders per slot), then each
